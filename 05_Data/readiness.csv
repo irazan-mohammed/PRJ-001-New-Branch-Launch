@@ -1,0 +1,11 @@
+project_id,check_id,work_package_id,mandatory_check,acceptance_owner_role,result,passed_day,simulated_evidence
+PRJ-001,RD01,W02,Required permits and lease evidence,Facilities lead,Pass,30,Simulated permit checklist and lease gate M02
+PRJ-001,RD02,W03,"Fit-out, electrical, HVAC and security accepted",Facilities lead,Pass,68,Inspection and corrective work I01 closed
+PRJ-001,RD03,W04,25 workstations and furniture accepted,Procurement lead,Pass,80,Quantity and condition acceptance
+PRJ-001,RD04,W06,Warehouse equipment and safety checks,Operations lead,Pass,85,Racking and handling inspection
+PRJ-001,RD05,W07,Two vehicles accepted and registered,Procurement lead,Pass,75,Vehicle register and inspection
+PRJ-001,RD06,W05,"25 endpoints, connectivity and access tests",IT lead,Pass,88,Simulated test record; I02 closed
+PRJ-001,RD07,W08,25 employees recruited and onboarded,HR lead,Pass,87,Anonymised simulated staffing tally
+PRJ-001,RD08,W09,25 mandatory training/induction completions,HR lead,Pass,100,Training roster simulation; A03 closed
+PRJ-001,RD09,W10; W11,"Assets, inventory and opening supplies reconciled",Operations lead,Pass,105,Asset and stock acceptance
+PRJ-001,RD10,W12; W13,Launch communications and final readiness approval,PM / Operations lead,Pass,118,Simulated launch checklist and gate M08

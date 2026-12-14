@@ -1,0 +1,24 @@
+project_id,work_package_id,cost_type,item,quantity,unit_cost_sar,baseline_total_sar,source_cell
+PRJ-001,W03,CAPEX,Interior renovation,1,85000,85000,CAPEX Analysis!E11
+PRJ-001,W03,CAPEX,Electrical and lighting,1,25000,25000,CAPEX Analysis!E12
+PRJ-001,W03,CAPEX,HVAC,4,12000,48000,CAPEX Analysis!E13
+PRJ-001,W03,CAPEX,Security and access,1,18000,18000,CAPEX Analysis!E14
+PRJ-001,W04,CAPEX,Workstations,25,1800,45000,CAPEX Analysis!E15
+PRJ-001,W04,CAPEX,Meeting room furniture,1,12000,12000,CAPEX Analysis!E16
+PRJ-001,W04,CAPEX,Storage cabinets,10,800,8000,CAPEX Analysis!E17
+PRJ-001,W05,CAPEX,Computers and laptops,25,2800,70000,CAPEX Analysis!E18
+PRJ-001,W05,CAPEX,Network infrastructure,1,15000,15000,CAPEX Analysis!E19
+PRJ-001,W05,CAPEX,Printers and scanners,3,2500,7500,CAPEX Analysis!E20
+PRJ-001,W05,CAPEX,Server and storage,1,18000,18000,CAPEX Analysis!E21
+PRJ-001,W06,CAPEX,Warehouse racking,10,2500,25000,CAPEX Analysis!E22
+PRJ-001,W06,CAPEX,Material handling,2,18000,36000,CAPEX Analysis!E23
+PRJ-001,W07,CAPEX,Delivery vehicle,1,95000,95000,CAPEX Analysis!E24
+PRJ-001,W07,CAPEX,Service vehicle,1,65000,65000,CAPEX Analysis!E25
+PRJ-001,W02,Pre-opening,Permits and registration,1,15000,15000,OPEX Analysis!E7
+PRJ-001,W08,Pre-opening,Recruitment,25,1200,30000,OPEX Analysis!E8
+PRJ-001,W09,Pre-opening,Staff training,25,1500,37500,OPEX Analysis!E9
+PRJ-001,W12,Pre-opening,Launch campaign,1,25000,25000,OPEX Analysis!E10
+PRJ-001,W01,Pre-opening,Consulting and legal,1,15000,15000,OPEX Analysis!E11
+PRJ-001,W11,Pre-opening,Initial consumables,1,20000,20000,OPEX Analysis!E12
+PRJ-001,W10,Pre-opening,Relocation and setup,1,12000,12000,OPEX Analysis!E13
+PRJ-001,W02,Pre-opening,Pre-opening rent,2,15000,30000,OPEX Analysis!E14

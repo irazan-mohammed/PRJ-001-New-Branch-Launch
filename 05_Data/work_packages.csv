@@ -1,0 +1,15 @@
+project_id,work_package_id,wbs_code,name,owner_role,planned_start_day,planned_finish_day,predecessor_ids,baseline_cost_sar,actual_start_day,actual_finish_day,acceptance_evidence
+PRJ-001,W01,1.1,Governance & approval,Sponsor / PM,1,10,—,15000,1,10,Approved charter and supplier/legal scope
+PRJ-001,W02,1.2,"Site, permits & lease",Facilities lead,11,30,W01,45000,11,30,Lease and required permit evidence
+PRJ-001,W03,2.1,Facility fit-out,Facilities lead,31,65,W02,176000,31,68,"Fit-out, HVAC and access acceptance"
+PRJ-001,W04,2.2,Furniture installation,Procurement lead,66,80,W03,65000,69,80,25 workstations and furniture accepted
+PRJ-001,W05,2.3,IT infrastructure,IT lead,66,85,W03,110500,69,88,"25 endpoints, network and access tested"
+PRJ-001,W06,2.4,Warehouse equipment,Operations lead,66,85,W03,61000,69,85,Racking and handling checks passed
+PRJ-001,W07,2.5,Fleet acquisition,Procurement lead,31,75,W02,160000,31,75,Two vehicles registered and accepted
+PRJ-001,W08,3.1,Recruitment & onboarding,HR lead,31,85,W02,30000,31,87,25 staff recruited; contracts verified
+PRJ-001,W09,3.2,Training & safety induction,HR lead,86,100,W05; W06; W08,37500,89,100,25 staff complete mandatory induction
+PRJ-001,W10,4.1,Relocation & setup,Operations lead,86,95,W05; W06; W07,12000,89,95,Assets transferred and reconciled
+PRJ-001,W11,4.2,Opening supplies,Operations lead,96,105,W10,20000,96,105,Opening consumables received
+PRJ-001,W12,4.3,Launch communications,Commercial lead,101,115,W09,25000,101,115,Customer communications approved
+PRJ-001,W13,5.1,Operational readiness gate,PM / Operations lead,116,118,W04; W07; W09; W11; W12,0,116,118,All mandatory readiness tests passed
+PRJ-001,W14,5.2,Handover & closure,Sponsor / Operations lead,119,120,W13,0,119,120,Signed simulated handover and closure

@@ -1,0 +1,10 @@
+PRJ-001 | Visual evidence index
+Source: PRJ-001_New_Branch_Launch_Complete.zip (23 files).
+Dashboard, Gantt, Risks, EVM_Status, Readiness: 04_Project_Control_Workbook.xlsx, corresponding worksheets.
+Financial_Feasibility, Cash_Flow_Forecast: 03_Financial_Analysis.xlsx, corresponding worksheets.
+Decision_Matrix: 02_Options_Analysis.xlsx, Decision Matrix worksheet.
+Three numbered document images: first page of corresponding original DOCX, rendered to PDF then PNG.
+Illustrative_Branch.png: AI-generated contextual illustration, not a real location or project evidence.
+All project values are simulated. Workbook images rendered from source, not invented dashboards.
+Checked: funding 850000; BAC 757000; final AC 762500; remaining 87500; CV -5500; CPI 0.992786885; SPI 1; day 120; staff 25; readiness 10/10.
+No publication performed. Repository links retained from approved template; not live-tested.

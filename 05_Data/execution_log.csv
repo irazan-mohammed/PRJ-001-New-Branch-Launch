@@ -1,0 +1,11 @@
+project_id,log_id,type,raised_day,work_package_id,related_id,description,owner_role,due_day,status,closed_or_transfer_day,resolution,meeting_id
+PRJ-001,I01,Issue,40,W03,R01,Fit-out inspection identifies rework; forecast schedule slip,Facilities lead,68,Closed,68,Fit-out accepted day 68; 3 days late.,MTG01
+PRJ-001,A01,Action,40,W03,I01,Re-sequence procurement and approve expedited rework,PM,50,Closed,50,Recovery plan and vendor follow-up recorded.,MTG01
+PRJ-001,CR01,Change,40,W03,R05,"Request authority for up to SAR 15,000 variance; no scope or baseline reset",Sponsor,45,Approved / closed,45,"Simulated authority to use held funding; actual net overrun SAR 5,500 at closure.",MTG01
+PRJ-001,A02,Action,40,W01,R05,Finance reviews EAC above funding and updates forecast,Finance lead,80,Closed,80,Day-80 EAC falls within funding after corrective action.,MTG01
+PRJ-001,I02,Issue,80,W05,R03,Endpoint configuration behind planned progress,IT lead,88,Closed,88,IT acceptance day 88; parallel staging completed.,MTG02
+PRJ-001,I03,Issue,80,W08,R04,Recruitment only 80% earned at checkpoint,HR lead,87,Closed,87,25 employees recruited by day 87.,MTG02
+PRJ-001,A03,Action,80,W09,I02; I03,"Compress training window using additional parallel sessions, retain all tests",HR lead,100,Closed,100,25 induction records accepted.,MTG02
+PRJ-001,A04,Action,80,W10,I02,Parallel relocation staging after IT and warehouse acceptance,Operations lead,95,Closed,95,Relocation complete; stock reconciled.,MTG02
+PRJ-001,A05,Action,120,W14,R07,Transfer monthly liquidity review and demand assumptions to operations,Finance lead,120,Transferred,120,Handover action BEN04; no operating results asserted.,MTG03
+PRJ-001,A06,Action,120,W14,R06,Set six-month benefits measurement and reporting owner,Operations lead,120,Transferred,120,Benefits register issued to business owners.,MTG03

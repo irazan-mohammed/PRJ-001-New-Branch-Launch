@@ -1,0 +1,4 @@
+project_id,meeting_id,day,participants_roles,agenda,key_findings,decision_actions,next_gate
+PRJ-001,MTG01,40,"PM, Coordinator, Facilities, Procurement, Finance, Sponsor","Fit-out, cost forecast, staffing","SPI 0.86, CPI 0.87; EAC SAR 868,119 exceeds funding ceiling.","Approve recovery plan and simulated CR01 spending authority up to 15,000; no baseline reset; A01–A02.",Day 80
+PRJ-001,MTG02,80,"PM, Coordinator, IT, HR, Operations, Finance","Recovery, IT and recruitment","SPI 0.96, CPI 0.98; fit-out accepted; IT and recruitment behind baseline.","I02–I03 and A03–A04; protect readiness gate, retain tests; EAC within funding.",Day 120
+PRJ-001,MTG03,120,"Sponsor, PM, Coordinator, Operations, Finance, HR",Readiness and closure,"All 10 readiness items pass; 25 staff; actual cost 762,500; 5,500 baseline overrun.",Simulated accept closure; transfer R06/R07 and A05–A06; benefits follow-up.,6 months

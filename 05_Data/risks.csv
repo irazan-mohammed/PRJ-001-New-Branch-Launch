@@ -1,0 +1,9 @@
+project_id,risk_id,work_package_id,threat,probability,impact,initial_score,owner_role,response,residual_probability,residual_impact,residual_score,disposition,linked_id
+PRJ-001,R01,W03,Fit-out defects or schedule delay,4,4,16,Facilities lead,Weekly inspection; staged acceptance; expedite approved rework,2,3,6,Closed at gate,I01
+PRJ-001,R02,W02,Permit / lease approval delay,3,5,15,Facilities lead,No mobilisation before permit gate; authority follow-up,1,5,5,Closed in simulation,M02
+PRJ-001,R03,W05,IT vendor or configuration delay,4,4,16,IT lead,Early purchase; test access; fast-track parallel setup,2,3,6,Closed at gate,I02
+PRJ-001,R04,W08,Staffing shortfall,3,4,12,HR lead,Pipeline and backup candidates; verified training,2,3,6,Closed at gate,I03
+PRJ-001,R05,W03,Cost escalation / funding overrun,4,4,16,Finance lead,"Spend approval, estimate to complete, reserve monitoring",2,3,6,Closed; variance retained,CR01
+PRJ-001,R06,Post-launch,Demand below forecast,4,5,20,Commercial lead,"Validate pipeline, track monthly sales / margin",3,4,12,Transferred to operations,BEN01
+PRJ-001,R07,Post-launch,Working capital / timing shortfall,4,5,20,Finance lead,Monthly liquidity forecast before launch; confirm funding,3,5,15,Transferred; gate condition,BEN04
+PRJ-001,R08,W06,Safety or equipment nonconformance,3,5,15,Operations lead,Inspection and stop-work for critical defects,1,5,5,Closed in simulation,RD04

@@ -1,0 +1,5 @@
+project_id,benefit_id,measure,baseline,target,measurement_method,owner_role,review,actual_status
+PRJ-001,BEN01,Regional transport cost reduction,Baseline cost to be measured,20% reduction,Monthly cost per comparable delivery / volume; compare to pre-launch baseline,Finance lead,6 months,Not measured
+PRJ-001,BEN02,Average delivery lead time,5 days (scenario),3 days,Mean elapsed days order confirmation to delivery; same service scope,Operations lead,6 months,Not measured
+PRJ-001,BEN03,Customer satisfaction,Not established,≥85%,"% satisfied responses; document scale, sample and response rate",Commercial lead,6 months,Not measured
+PRJ-001,BEN04,Liquidity & demand validation,Forecast assumptions only,Monthly cash sufficiency and sales validation,"Rolling monthly collections, working capital and cash forecast; assess funding before committing",Finance lead,Pre-launch gate and monthly,Not measured

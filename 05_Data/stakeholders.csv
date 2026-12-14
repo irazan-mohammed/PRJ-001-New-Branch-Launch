@@ -1,0 +1,12 @@
+project_id,stakeholder_id,role,power,interest,engagement,expectation,cadence_channel,owner_role
+PRJ-001,ST01,Executive sponsor,High,High,Manage closely,"Funding, decision gates and benefits",Checkpoint steering report; exceptions within 1 day,PM
+PRJ-001,ST02,Project manager,High,High,Manage closely,Integrated plan and baseline control,Weekly coordination; decisions logged,Coordinator
+PRJ-001,ST03,Branch operations manager,High,High,Manage closely,"Safe, usable branch and handover",Weekly readiness review; gate sign-off,PM
+PRJ-001,ST04,Finance lead,High,High,Manage closely,"Commitments, liquidity and variance",Weekly cost reconciliation; gate approval,PM
+PRJ-001,ST05,Facilities lead,Medium,High,Keep informed,"Lease, permits and fit-out acceptance",Weekly worksite update,Coordinator
+PRJ-001,ST06,Procurement lead,Medium,High,Keep informed,Vendor lead times and inspection,Weekly order tracker,Coordinator
+PRJ-001,ST07,IT lead,Medium,High,Keep informed,Connectivity and secure access,Weekly test status; urgent incidents,Coordinator
+PRJ-001,ST08,HR lead,Medium,High,Keep informed,25 staff recruited and trained,Weekly staffing tracker,Coordinator
+PRJ-001,ST09,Commercial lead,Medium,High,Keep informed,Launch communications and service coverage,Checkpoint launch review,Coordinator
+PRJ-001,ST10,Authority / landlord (role),High,Medium,Keep satisfied,Compliance and lease conditions,Required submission/inspection windows,Facilities lead
+PRJ-001,ST11,Employees / customers (groups),Low,High,Keep informed,"Training, service access, continuity",Onboarding briefing / launch notice,Operations lead
